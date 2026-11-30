@@ -1,0 +1,4 @@
+pillow
+pyzbar
+qrcode
+opencv-python
