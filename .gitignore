@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Exported secrets
+otpauth_uris.txt
+otpauth_qr/
+*.png
+*.jpg
+*.jpeg
