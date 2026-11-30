@@ -6,9 +6,19 @@ Scan the export QR live with a webcam, or pass screenshots. Multi-part exports (
 
 ## Setup
 
+Linux and macOS:
+
 ```
 python3 -m venv .venv
 source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Windows (PowerShell):
+
+```
+py -m venv .venv
+.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
@@ -16,6 +26,9 @@ You also need the zbar library:
 
 - Debian/Ubuntu: `sudo apt install libzbar0`
 - macOS: `brew install zbar`
+- Windows: nothing extra, zbar is bundled with `pyzbar`. If importing it fails with a missing DLL error, install the [Visual C++ Redistributable for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784).
+
+On Windows, use `py` instead of `python3` in the commands below.
 
 ## Usage
 
