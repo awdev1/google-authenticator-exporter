@@ -6,6 +6,8 @@ Scan the export QR live with a webcam, or pass screenshots. Multi-part exports (
 
 ## Setup
 
+Tested with Python 3.13.5.
+
 Linux and macOS:
 
 ```
